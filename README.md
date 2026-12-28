@@ -63,20 +63,6 @@ class Hitesh:
 
 ---
 
-## 🚀 Projects
-
-| Project | What it does | Tech |
-| :--- | :--- | :---: |
-| 🧮 **Basic Calculator** | Command-line calculator to practise core logic, functions, and control flow | Python |
-| 📷 **QR Code Generator** | Turns text and links into scannable QR codes | Python |
-| 📄 **PDF Merger** | Combines multiple PDFs into a single document | Python |
-
-All code lives here: **[Python Projects Collection](https://github.com/ur-hiteshchauhan/my-python-projects)**
-
-> More projects are on the way as I move deeper into NumPy, Pandas, and machine learning.
-
----
-
 ## 🏆 Certifications and achievements
 
 - 📜 **Python Bootcamp**, CodeWithHarry (completed)
